@@ -57,6 +57,57 @@
     overflow-wrap: anywhere;
 }
 
+.resource-modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.resource-secondary-button,
+.resource-delete-button {
+    padding: 12px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    font: bold 13px Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.resource-secondary-button {
+    background-color: var(--background-color);
+    color: var(--main-color);
+}
+
+.resource-delete-button {
+    border-color: var(--red-color);
+    background-color: var(--red-color);
+    color: var(--white);
+}
+
+.resource-delete-confirmation {
+    margin-top: 22px;
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--background-color);
+    overflow-wrap: anywhere;
+}
+
+.resource-modal-error {
+    color: var(--red-color);
+    font-weight: bold;
+}
+
+.resource-modal button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.resource-modal button:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
 @media (max-width: 550px) {
     .resource-modal {
         padding: 25px 18px;
