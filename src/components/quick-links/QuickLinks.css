@@ -3,6 +3,16 @@
     background-color: var(--soft-background);
 }
 
+.resource-feedback {
+    margin: 0 0 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.resource-feedback:empty {
+    margin: 0;
+}
+
 .quick-links h2 {
     margin: 0 0 20px;
     font-family: Georgia, "Times New Roman", serif;
