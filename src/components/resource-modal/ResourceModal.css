@@ -108,6 +108,15 @@
     outline-offset: 3px;
 }
 
+.resource-modal-image {
+    display: block;
+    width: 100%;
+    max-height: 320px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    object-fit: contain;
+}
+
 @media (max-width: 550px) {
     .resource-modal {
         padding: 25px 18px;

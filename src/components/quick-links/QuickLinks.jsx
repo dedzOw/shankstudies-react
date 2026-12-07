@@ -8,6 +8,10 @@ const apiUrl = import.meta.env.DEV ? "http://localhost:3001/api/useful-links":"h
 const UsefulLink = (props) => {
     return (
         <button className="resource-card" type="button" onClick={() => props.onSelect(props.link)}>
+            {props.link.main_image && (
+                <img className="resource-card-image" src={new URL(`/images/${encodeURIComponent(props.link.main_image)}`, apiUrl).href} alt="" />
+            )}
+
             <span className="resource-title">
                 {props.link.title}
             </span>

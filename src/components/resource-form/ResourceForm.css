@@ -109,6 +109,15 @@
     color: var(--main-color);
 }
 
+.resource-current-image {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: 160px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
 @media (max-width: 550px) {
     .resource-form {
         padding: 25px 18px;
